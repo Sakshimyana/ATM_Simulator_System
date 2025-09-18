@@ -1,7 +1,6 @@
-import javax.swing.*;
-import java.awt.*;
 import java.awt.event.*;
 import java.sql.*;
+import javax.swing.*;
 
 public class BalanceEnquiry extends JFrame implements ActionListener {
 
